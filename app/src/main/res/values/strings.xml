@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Stock Tracker</string>
+    
+    <!-- Navigation -->
+    <string name="nav_transactions">Transactions</string>
+    <string name="nav_portfolio">Portfolio</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_settings">Settings</string>
+    
+    <!-- Common -->
+    <string name="add">Add</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="confirm">Confirm</string>
+    <string name="search">Search</string>
+    
+    <!-- Transaction -->
+    <string name="add_transaction">Add Transaction</string>
+    <string name="edit_transaction">Edit Transaction</string>
+    <string name="transaction_type">Type</string>
+    <string name="stock_symbol">Stock Symbol</string>
+    <string name="stock_name">Stock Name</string>
+    <string name="quantity">Quantity</string>
+    <string name="price_per_share">Price per Share</string>
+    <string name="total_amount">Total Amount</string>
+    <string name="transaction_date">Date</string>
+    <string name="brokerage_account">Brokerage Account</string>
+    <string name="notes">Notes</string>
+    <string name="buy">Buy</string>
+    <string name="sell">Sell</string>
+    <string name="charges_taxes">Charges &amp; Taxes</string>
+    
+    <!-- Portfolio -->
+    <string name="current_holdings">Current Holdings</string>
+    <string name="avg_price">Avg Price</string>
+    <string name="current_price">Current Price</string>
+    <string name="pnl">P&amp;L</string>
+    <string name="unrealized_pnl">Unrealized P&amp;L</string>
+    <string name="realized_pnl">Realized P&amp;L</string>
+    
+    <!-- Reports -->
+    <string name="profit_loss_report">Profit &amp; Loss Report</string>
+    <string name="date_range">Date Range</string>
+    <string name="from_date">From</string>
+    <string name="to_date">To</string>
+    <string name="filter_by_account">Filter by Account</string>
+    <string name="filter_by_stock">Filter by Stock</string>
+    
+    <!-- Settings -->
+    <string name="brokerage_accounts">Brokerage Accounts</string>
+    <string name="add_account">Add Account</string>
+    <string name="account_name">Account Name</string>
+    <string name="broker_name">Broker Name</string>
+    <string name="account_number">Account Number</string>
+    
+    <string name="categories">Categories</string>
+    <string name="add_category">Add Category</string>
+    <string name="category_name">Category Name</string>
+    <string name="category_type">Category Type</string>
+    <string name="tax">Tax</string>
+    <string name="charge">Charge</string>
+    <string name="description">Description</string>
+    <string name="default_rate">Default Rate (%)</string>
+    
+    <!-- Sync & Export -->
+    <string name="sync_with_drive">Sync with Google Drive</string>
+    <string name="export_data">Export Data</string>
+    <string name="import_data">Import Data</string>
+    <string name="export_json">Export to JSON</string>
+    <string name="import_json">Import from JSON</string>
+    
+    <!-- Messages -->
+    <string name="transaction_added">Transaction added successfully</string>
+    <string name="transaction_updated">Transaction updated successfully</string>
+    <string name="transaction_deleted">Transaction deleted successfully</string>
+    <string name="account_added">Account added successfully</string>
+    <string name="category_added">Category added successfully</string>
+    <string name="data_exported">Data exported successfully</string>
+    <string name="data_imported">Data imported successfully</string>
+    <string name="sync_completed">Sync completed successfully</string>
+    
+    <!-- Errors -->
+    <string name="error_invalid_input">Please check your input</string>
+    <string name="error_stock_not_found">Stock not found</string>
+    <string name="error_export_failed">Export failed</string>
+    <string name="error_import_failed">Import failed</string>
+    <string name="error_sync_failed">Sync failed</string>
+</resources>
